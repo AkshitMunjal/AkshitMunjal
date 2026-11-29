@@ -60,10 +60,10 @@
 
 ### Tech stack
 
-**AI and LLMs:** LangGraph · LangChain · MCP · RAG · OpenAI · Groq · Cohere · Qdrant
-**Automation:** n8n · Vapi · Playwright · Selenium · Telegram / WhatsApp bots
-**ML and Data:** Python · Scikit-learn · XGBoost · Pandas · SQL · Power BI
-**MLOps and Cloud:** MLflow · DVC · DagsHub · GitHub Actions · AWS EC2/S3 · Prometheus · Grafana
+**AI and LLMs:** LangGraph · LangChain · MCP · RAG · OpenAI · Groq · Cohere · Qdrant<br>
+**Automation:** n8n · Vapi · Playwright · Selenium · Telegram / WhatsApp bots<br>
+**ML and Data:** Python · Scikit-learn · XGBoost · Pandas · SQL · Power BI<br>
+**MLOps and Cloud:** MLflow · DVC · DagsHub · GitHub Actions · AWS EC2/S3 · Prometheus · Grafana<br>
 **Backend and Ops:** FastAPI · Django REST · Docker · Redis · Supabase · PostgreSQL · MySQL · Git
 
 <p align="center">
