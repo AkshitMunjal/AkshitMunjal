@@ -13,7 +13,11 @@
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/AkshitMunjal/AkshitMunjal/main/assets/hero-3d.svg" width="760" />
+  <img src="https://raw.githubusercontent.com/AkshitMunjal/AkshitMunjal/main/assets/hero-cube.svg" width="760" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AkshitMunjal/AkshitMunjal/main/assets/terminal-3d.svg" width="760" />
 </p>
 
 ---
@@ -28,6 +32,10 @@
 - I like turning a manual, repetitive business process into an AI system that runs on its own, with a human in the loop where it matters
 
 ---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AkshitMunjal/AkshitMunjal/main/assets/projects-ring.svg" width="760" />
+</p>
 
 ### Featured work
 
