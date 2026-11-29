@@ -12,6 +12,10 @@
 <img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20roles-2ea44f?style=for-the-badge" />
 </p>
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/AkshitMunjal/AkshitMunjal/main/assets/hero-3d.svg" width="760" />
+</p>
+
 ---
 
 ### About me
