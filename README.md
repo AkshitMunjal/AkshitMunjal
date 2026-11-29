@@ -80,14 +80,6 @@
 
 ---
 
-### My GitHub activity
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AkshitMunjal&hide_border=true&bg_color=ffffff&color=2ea44f&line=2ea44f&point_color=1b7f3b&area=true&area_color=2ea44f" width="95%" />
-</p>
-
----
-
 ### Let's connect
 
 I am open to AI Engineer, Agentic AI and LLM automation roles. Message me on [LinkedIn](https://www.linkedin.com/in/akshitmunjal-ai/) or write to [akshitmunjal479@gmail.com](mailto:akshitmunjal479@gmail.com).
