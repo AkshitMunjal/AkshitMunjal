@@ -1,6 +1,6 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea44f,100:a8e6b8&height=200&section=header&text=Akshit%20Munjal&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20LLM%20Automation%20%C2%B7%20MLOps&descAlignY=60&descSize=17" width="100%" />
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AkshitMunjal/AkshitMunjal/main/assets/hero-cube.svg" width="760" />
+</p>
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=2EA44F&center=true&vCenter=true&width=640&lines=I+build+AI+agents+that+do+real+business+work;MCP+%2B+LangGraph+%2B+n8n+%2B+RAG;Telegram%2C+WhatsApp+and+voice+bots+for+real+clients;From+messy+data+to+deployed+systems" />
@@ -10,14 +10,6 @@
 <a href="https://www.linkedin.com/in/akshitmunjal-ai/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:akshitmunjal479@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20roles-2ea44f?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AkshitMunjal/AkshitMunjal/main/assets/hero-cube.svg" width="760" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AkshitMunjal/AkshitMunjal/main/assets/terminal-3d.svg" width="760" />
 </p>
 
 ---
