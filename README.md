@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=2EA44F&center=true&vCenter=true&width=640&lines=I+build+AI+agents+that+do+real+business+work;MCP+%2B+LangGraph+%2B+n8n+%2B+RAG;Telegram%2C+WhatsApp+and+voice+bots+for+real+clients;From+messy+data+to+deployed+systems" />
-</p>
-
-<p align="center">
 <a href="https://www.linkedin.com/in/akshitmunjal-ai/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:akshitmunjal479@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20roles-2ea44f?style=for-the-badge" />
@@ -87,5 +83,3 @@
 ### Let's connect
 
 I am open to AI Engineer, Agentic AI and LLM automation roles. Message me on [LinkedIn](https://www.linkedin.com/in/akshitmunjal-ai/) or write to [akshitmunjal479@gmail.com](mailto:akshitmunjal479@gmail.com).
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a8e6b8,100:2ea44f&height=120&section=footer" width="100%" />
